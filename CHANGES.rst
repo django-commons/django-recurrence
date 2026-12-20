@@ -2,11 +2,12 @@
 Changes
 =======
 
-Unreleased
-----------
+1.15.2 (2026-12-20)
+-------------------
 
 - Fix an ``IntegrityError`` in the rule manager when saving weekdays
   without an ordinal, such as ``BYDAY=MO`` (#119).
+  [Yahiro025]
 
 1.15.1 (2026-11-22)
 -------------------
