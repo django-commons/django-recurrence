@@ -6,9 +6,9 @@ django-recurrence
    :target: https://github.com/django-commons/
    :alt: Django Commons
 
-.. image:: https://img.shields.io/github/stars/django-commons/django-recurrence.svg?label=Stars&style=socialcA
+.. image:: https://img.shields.io/github/stars/django-commons/django-recurrence.svg?label=Stars&style=social
    :target: https://github.com/django-commons/django-recurrence
-   :alt: GitHub
+   :alt: GitHub stars
 
 .. image:: https://img.shields.io/pypi/v/django-recurrence.svg
    :target: https://pypi.org/project/django-recurrence/
@@ -18,7 +18,7 @@ django-recurrence
    :target: https://pypi.org/project/django-recurrence/
    :alt: Supported Python versions
 
-.. image:: https://img.shields.io/pypi/djversions/django-recurrence.svg
+.. image:: https://img.shields.io/pypi/frameworkversions/django/django-recurrence.svg
    :target: https://pypi.org/project/django-recurrence/
    :alt: Supported Django versions
 
@@ -26,10 +26,9 @@ django-recurrence
    :target: https://django-recurrence.readthedocs.io/
    :alt: Documentation
 
-.. image:: https://github.com/django-commons/django-recurrence/workflows/Test/badge.svg
-   :target: https://github.com/django-commons/django-recurrence/actions
-   :alt: GitHub actions
-
+.. image:: https://github.com/django-commons/django-recurrence/actions/workflows/test.yml/badge.svg
+   :target: https://github.com/django-commons/django-recurrence/actions/workflows/test.yml
+   :alt: Test
 
 django-recurrence is a utility for working with recurring dates in Django.
 
