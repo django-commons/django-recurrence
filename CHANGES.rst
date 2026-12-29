@@ -2,6 +2,15 @@
 Changes
 =======
 
+Unreleased
+----------
+
+- Support the fifth weekday of a month, such as ``BYDAY=5MO``, in the
+  widget and in ``Rule.to_text()``. The widget failed to load these
+  rules, and ``to_text()`` left out the position or raised a
+  ``TypeError``, as it did for the short text of the fourth weekday
+  (#150).
+
 1.15.2 (2026-12-20)
 -------------------
 

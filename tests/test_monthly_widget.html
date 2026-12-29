@@ -76,6 +76,13 @@ window.addEventListener('load', async function () {
         textarea = await openWidget(textarea.value);
         check(label + ' saved selection survives reopening', selectedDays(), days);
     }
+
+    for (var rule of ['BYDAY=5MO', 'BYDAY=MO;BYSETPOS=5']) {
+        await openWidget('RRULE:FREQ=MONTHLY;' + rule);
+        var position = fixture.querySelector('.monthly select[name=position]');
+        check(rule + ' restored position', [Number(position.value)], [5]);
+    }
+
     document.body.dataset.failures = String(failures);
     document.title = failures ? failures + ' failures' : 'All monthly widget tests passed';
 });

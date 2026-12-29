@@ -1,3 +1,4 @@
+import pytest
 from django.utils import translation
 
 from recurrence import Rule
@@ -53,6 +54,18 @@ def test_rule_to_text_yearly_byday():
         recurrence.YEARLY,
         byday=[1, 3],
     ).to_text(True) == 'annually, on the Tue, Thu'
+
+
+@pytest.mark.parametrize('rule', [
+    # the ordinal as part of BYDAY, and as BYSETPOS
+    lambda position: Rule(recurrence.MONTHLY, byday=recurrence.MO(position)),
+    lambda position: Rule(recurrence.MONTHLY, byday=recurrence.MO, bysetpos=position),
+])
+def test_rule_to_text_fourth_and_fifth_weekday(rule):
+    assert rule(4).to_text() == 'monthly, on the fourth Monday'
+    assert rule(4).to_text(short=True) == 'monthly, on the 4th Mon'
+    assert rule(5).to_text() == 'monthly, on the fifth Monday'
+    assert rule(5).to_text(short=True) == 'monthly, on the 5th Mon'
 
 
 def test_rule_to_text_translates_may():
